@@ -117,3 +117,10 @@ footer p { margin: 0; }
   .links.open { display: flex; }
   .links a { padding: 14px 6vw; }
 }
+/* About photo */
+.about { display: flex; gap: 32px; align-items: center; flex-wrap: wrap; }
+.avatar {
+  width: 180px; height: 180px;
+  border-radius: 50%; object-fit: cover;
+  border: 2px solid var(--line);
+}
