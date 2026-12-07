@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Portfolio of Mohamed Aziz Abdennadher, ICT engineering student." />
+    <title>Mohamed Aziz Abdennadher | Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <header class="nav">
+      <a class="logo" href="#home">MAA</a>
+      <button class="menu-btn" aria-label="Open menu" aria-expanded="false">Menu</button>
+      <nav class="links" id="links">
+        <a href="#home">Home</a>
+        <a href="#about">About me</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" id="home">
+        <h1>Mohamed Aziz <span class="grad">Abdennadher</span></h1>
+        <h2>ICT Engineering Student</h2>
+        <p>
+          I am passionate about technology, programming, cyber security and
+          artificial intelligence. I build and break things to understand how
+          they work.
+        </p>
+        <div class="actions">
+          <a href="mailto:azizabdelnadher@gmail.com" class="btn">Contact me</a>
+          <a href="https://github.com/Mohamed-Aziz-Abdennadher" class="btn ghost" target="_blank" rel="noopener">GitHub</a>
+          <a href="https://www.linkedin.com/in/abdennadher-mohamed-aziz-45382542b" class="btn ghost" target="_blank" rel="noopener">LinkedIn</a>
+        </div>
+      </section>
+
+      <section class="section" id="about">
+        <h3>About me</h3>
+        <p class="lead">
+          I am an ICT engineering student. I enjoy turning theory into working
+          projects, from web pages to hardware and security experiments.
+        </p>
+        <ul class="skills">
+          <li>HTML &amp; CSS</li>
+          <li>JavaScript</li>
+          <li>VHDL</li>
+          <li>Cyber security</li>
+          <li>Artificial intelligence</li>
+          <li>Signal processing</li>
+        </ul>
+      </section>
+
+      <section class="section" id="projects">
+        <h3>Projects</h3>
+        <div class="grid">
+          <!-- Replace each card with one of your real projects -->
+          <article class="card">
+            <h4>Personal portfolio</h4>
+            <p>The website you are reading, built with HTML, CSS and JavaScript.</p>
+            <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+            <a href="#" class="more">View project</a>
+          </article>
+          <article class="card">
+            <h4>Project name</h4>
+            <p>One sentence on what it does and the problem it solves.</p>
+            <div class="tags"><span>Cyber security</span><span>Python</span></div>
+            <a href="#" class="more">View project</a>
+          </article>
+          <article class="card">
+            <h4>Project name</h4>
+            <p>One sentence on what it does and the problem it solves.</p>
+            <div class="tags"><span>AI</span><span>Python</span></div>
+            <a href="#" class="more">View project</a>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="contact">
+        <h3>Contact</h3>
+        <p class="lead">Have a project, an internship offer or a question? Write to me.</p>
+        <p>Email: <a class="mail" href="mailto:azizabdelnadher@gmail.com">azizabdelnadher@gmail.com</a></p>
+        <a href="mailto:azizabdelnadher@gmail.com" class="btn">Send an email</a>
+      </section>
+    </main>
+
+    <footer>
+      <p>&copy; <span id="year"></span> Mohamed Aziz Abdennadher</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
